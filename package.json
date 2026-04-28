@@ -1,0 +1,12 @@
+{
+  "name": "tarea07-monorepo",
+  "version": "1.0.0",
+  "description": "Proyecto estructurado con frontend y backend separados",
+  "scripts": {
+    "dev": "concurrently \"npm start --prefix frontend\" \"npm run dev --prefix backend\"",
+    "install-all": "npm install && npm install --prefix frontend && npm install --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
